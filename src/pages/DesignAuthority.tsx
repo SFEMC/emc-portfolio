@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import CalendlyButton from '../components/CalendlyButton'
 import TouchpointMatrix from '../components/diagrams/TouchpointMatrix'
 import SystemRings from '../components/diagrams/SystemRings'
@@ -564,6 +565,12 @@ export default function DesignAuthority() {
 
           <p className="text-[var(--grey-text)] text-[15px] text-center mt-10 max-w-2xl mx-auto">
             Your organisation may need support in a different shape. We are happy to discuss how we might work with your programme in other ways.
+          </p>
+          <p className="text-navy text-[16px] font-semibold text-center mt-4 max-w-2xl mx-auto">
+            We can also own the delivery of what we design.{' '}
+            <Link to="/delivery" className="text-[var(--gold)] underline underline-offset-4 hover:opacity-80">
+              See Technology and Product Delivery.
+            </Link>
           </p>
         </div>
       </section>

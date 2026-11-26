@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import CalendlyButton from '../components/CalendlyButton'
 import LatestArticles from '../components/LatestArticles'
-import TheGap from '../components/diagrams/TheGap'
 import { useRevealOnScroll, gsap, prefersReducedMotion } from '../hooks/useScrollAnim'
 
 /**
@@ -39,10 +38,10 @@ export default function Home() {
             Product Management. Service Design. Delivery Leadership.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap" data-reveal>
-            <Link to="/design-authority" className="btn-primary">
-              See our offer
+            <a href="#offers" className="btn-primary">
+              See our offers
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </Link>
+            </a>
             <div className="on-dark inline-flex">
               <CalendlyButton className="btn-secondary">
                 Book a call
@@ -57,25 +56,43 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. OUR OFFER — Design Authority */}
-      <section className="section-light">
+      {/* 2. OUR OFFERS — Design Authority and Delivery, equal weight */}
+      <section id="offers" className="section-light scroll-mt-24">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
-          <span className="eyebrow mb-6" data-reveal>Our offer</span>
-          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
-            Design Authority for your Transformation.
+          <span className="eyebrow mb-6" data-reveal>Our offers</span>
+          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-14 max-w-[760px]" data-reveal>
+            What we offer.
           </h2>
-          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-12" data-reveal>
-            We combine governance, delivery and the systemic service view to ensure your transformation invests in the right thing. We prototype, test and refine before you commit resource at scale. Design Authority fills the gap between strategy and workstream delivery by holding the service view and the system view at the same time.
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-7" data-reveal-stagger>
+            {[
+              {
+                title: 'Design Authority',
+                body: 'We hold the service and system view across your transformation, so you invest in the right thing.',
+                cta: 'Explore Design Authority',
+                to: '/design-authority',
+              },
+              {
+                title: 'Technology and Product Delivery',
+                body: 'We design the service, own the build and prepare your staff for go-live, so the platform you buy works for the people who use it.',
+                cta: 'Explore delivery',
+                to: '/delivery',
+              },
+            ].map((o) => (
+              <div key={o.title} className="emc-card flex flex-col border-t-[3px] border-t-[var(--gold)]" data-reveal>
+                <h3 className="text-navy text-[26px] font-semibold mb-4">{o.title}</h3>
+                <p className="text-[var(--grey-text)] text-[17px] leading-relaxed mb-8 flex-1">{o.body}</p>
+                <div>
+                  <Link to={o.to} className="btn-primary">
+                    {o.cta}
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="max-w-[680px] text-navy text-[18px] md:text-[19px] font-semibold leading-relaxed mt-12" data-reveal>
+            You can take either on its own, or both in one role from the decision to go-live.
           </p>
-          <div data-reveal>
-            <TheGap />
-          </div>
-          <div className="mt-14 flex flex-wrap gap-4" data-reveal>
-            <Link to="/design-authority" className="btn-primary">
-              Explore Design Authority
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -89,7 +106,7 @@ export default function Home() {
           <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-14" data-reveal>
             The capabilities we bring to every engagement.
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-7" data-reveal-stagger>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-7" data-reveal-stagger>
             {[
               {
                 title: 'Product management',
@@ -115,6 +132,15 @@ export default function Home() {
                 icon: (
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                  </svg>
+                ),
+              },
+              {
+                title: 'Platform implementation',
+                body: 'We own the build on platform implementations as product owner and service designer, from blueprint to go-live. We lead the change management and business readiness that go with it. Our focus is Salesforce Education Cloud for universities.',
+                icon: (
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M7 8l3 3-3 3M13 14h4"/>
                   </svg>
                 ),
               },

@@ -3,6 +3,8 @@ import { useEffect } from 'react'
 import Home from './pages/Home'
 import About from './pages/About'
 import DesignAuthority from './pages/DesignAuthority'
+import Delivery from './pages/Delivery'
+import EducationCloud from './pages/EducationCloud'
 import Resources from './pages/Resources'
 import Articles from './pages/Articles'
 import Article from './pages/Article'
@@ -32,6 +34,8 @@ function AnimatedRoutes() {
       <Routes location={location}>
         <Route path="/" element={<Home />} />
         <Route path="/design-authority" element={<DesignAuthority />} />
+        <Route path="/delivery" element={<Delivery />} />
+        <Route path="/delivery/education-cloud" element={<EducationCloud />} />
         <Route path="/about" element={<About />} />
         <Route path="/articles" element={<Articles />} />
         <Route path="/articles/:slug" element={<Article />} />
