@@ -27,6 +27,29 @@ const steps = [
   { title: 'Improve after launch.', body: 'We keep the roadmap after launch and change the service as we learn from the people who use it.' },
 ]
 
+const roles = [
+  {
+    title: 'Product owner and product manager',
+    body: 'We set the product vision and scope, prioritise the backlog a sprint ahead and accept sprint work on signed-off tickets only. We keep an out-of-scope register and recommend what comes next.',
+  },
+  {
+    title: 'Delivery manager',
+    body: 'We run the RAID log, milestone plan and change control, report risks and decisions each week and agree one accountable owner for every activity through to go-live.',
+  },
+  {
+    title: 'Business analyst',
+    body: 'We write the requirements and user stories, agree them with your developers or partner and prepare the subject matter input each sprint needs before planning.',
+  },
+  {
+    title: 'Service designer',
+    body: 'We blueprint the end-to-end service, map the processes and align your operating procedures to what the build does.',
+  },
+  {
+    title: 'Change and readiness lead',
+    body: 'We train your users, issue the guides, prepare the data protection and legal sign-offs and assemble the go/no-go readiness pack. We stay through early life support to exit.',
+  },
+]
+
 const work = [
   {
     tag: 'A UK university. In delivery.',
@@ -70,7 +93,7 @@ export default function Delivery() {
   useRevealOnScroll()
   usePageMeta(
     'Technology and Product Delivery | Eddystone Mersey Consulting',
-    'Service-led platform implementation. We design the service and own the build, so the platform you buy works for the people who use it.'
+    'Service-led delivery for SaaS platforms and custom builds. We design the service and own the build, so what you buy or build works for the people who use it.'
   )
 
   // Support links such as /delivery#how-we-deliver from other pages
@@ -96,10 +119,10 @@ export default function Delivery() {
             Technology and Product Delivery.
           </h1>
           <p className="text-white text-[20px] md:text-[24px] font-semibold mb-3" data-reveal>
-            Service-led platform implementation.
+            Service-led delivery for SaaS platforms and custom builds.
           </p>
           <p className="italic text-[18px] md:text-[20px] text-[var(--gold)] max-w-2xl mx-auto mb-12" data-reveal>
-            We make sure the platform you buy works for the people who use it.
+            Whether you buy a platform or build your own, we make sure it works for the people who use it.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap" data-reveal>
             <a href="#how-we-deliver" className="btn-primary">
@@ -120,7 +143,7 @@ export default function Delivery() {
           <h2 className={H2} data-reveal>Where implementations go wrong.</h2>
           <div className={`${BODY} space-y-5`}>
             <p data-reveal>
-              Organisations buy a platform to fix a service. The build team configures it to the process they find. Nobody has designed that process. Staff build workarounds before go-live. Users meet the old problems in a new system.
+              Organisations buy a platform or commission a build to fix a service. The build team configures or codes it around the process they find. Nobody has designed that process. Staff build workarounds before go-live. Users meet the old problems in a new system.
             </p>
             <p data-reveal>
               Requirements pass from the person who maps the journey to the person who writes the backlog to the team who builds. Each handoff strips out the reason behind a requirement. The build team delivers what the ticket says and users still get stuck.
@@ -146,7 +169,7 @@ export default function Delivery() {
           <span className="eyebrow mb-6" data-reveal>The method</span>
           <h2 className={H2} data-reveal>How we deliver.</h2>
           <p className={`${BODY} mb-14`} data-reveal>
-            Samuel acts as service designer and product owner in one role. He maps the service, turns it into the backlog and makes the product decisions through to go-live. He leads the change management and business readiness that get your staff ready to run it. Your build team or implementation partner configures the platform.
+            Samuel works across the roles a delivery needs: product owner, delivery manager, business analyst, service designer and change lead. He takes the role your team lacks, or holds several at once. He maps the service, turns it into the backlog and makes the product decisions through to go-live. Your developers, supplier or implementation partner do the build.
           </p>
           <ol className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-16" data-reveal-stagger>
             {steps.map((s, i) => (
@@ -160,6 +183,53 @@ export default function Delivery() {
             ))}
           </ol>
           <BlueprintToBacklog />
+        </div>
+      </section>
+
+      {/* 4a. ROLES */}
+      <section className="section-surface border-t border-[color:var(--border-light)]">
+        <div className={WRAP}>
+          <span className="eyebrow mb-6" data-reveal>The roles</span>
+          <h2 className={H2} data-reveal>Roles we take on.</h2>
+          <p className={`${BODY} mb-14`} data-reveal>
+            We take the role your team lacks, or hold several at once. We hand each one to your permanent team before we leave, with a plan, shadowing and a walk-through of every decision.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" data-reveal-stagger>
+            {roles.map((r) => (
+              <div key={r.title} className="emc-card" data-reveal>
+                <h3 className="text-navy text-[20px] font-semibold mb-3 leading-snug">{r.title}</h3>
+                <p className="text-[var(--grey-text)] text-[15px] leading-relaxed">{r.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4b. SAAS OR CUSTOM BUILD */}
+      <section className="section-light border-t border-[color:var(--border-light)]">
+        <div className={WRAP}>
+          <span className="eyebrow mb-6" data-reveal>Any build</span>
+          <h2 className={H2} data-reveal>SaaS or custom build.</h2>
+          <p className={`${BODY} mb-14`} data-reveal>
+            The method stays the same whether you configure a platform or build from scratch. We adapt the roles we take to the team you already have.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-7" data-reveal-stagger>
+            {[
+              {
+                title: 'SaaS platforms',
+                body: 'You buy a platform such as Salesforce Education Cloud and a partner configures it. We design your service around the platform, own the configuration backlog and keep the partner building what your users need.',
+              },
+              {
+                title: 'Custom builds',
+                body: 'Your own developers or a supplier build the service. We write the user stories, own the backlog and lead the team from discovery to live, as Samuel did on the Windsor Framework Pet Travel Scheme.',
+              },
+            ].map((c) => (
+              <div key={c.title} className="emc-card" data-reveal>
+                <h3 className="text-navy text-[22px] font-semibold mb-3">{c.title}</h3>
+                <p className="text-[var(--grey-text)] text-[15px] leading-relaxed">{c.body}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -252,7 +322,7 @@ export default function Delivery() {
             Talk to us.
           </h2>
           <p className="text-[#A9B4C6] text-[18px] md:text-[19px] leading-relaxed max-w-2xl mx-auto mb-10" data-reveal>
-            If you are buying a platform, or you have one that does not work for your users, we should talk.
+            If you are buying a platform, building a service or running one that does not work for your users, we should talk.
           </p>
           <CalendlyButton className="btn-primary">
             Book a call

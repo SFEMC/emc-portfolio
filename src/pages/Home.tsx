@@ -73,7 +73,7 @@ export default function Home() {
               },
               {
                 title: 'Platform Implementation and Product Delivery',
-                body: 'We design the service, own the build and prepare your staff for go-live, so the platform you buy works for the people who use it.',
+                body: 'We design the service, own the build and prepare your staff for go-live, so the platform you buy or build works for the people who use it.',
                 cta: 'Explore delivery',
                 to: '/delivery',
               },
@@ -137,7 +137,7 @@ export default function Home() {
               },
               {
                 title: 'Platform implementation',
-                body: 'We own the build on platform implementations as product owner and service designer, from blueprint to go-live. We lead the change management and business readiness that go with it. Our focus is Salesforce Education Cloud for universities.',
+                body: 'We take the product owner, delivery manager, business analyst and service design roles on SaaS implementations and custom builds, from blueprint to go-live. We lead the change management and business readiness that go with them. For universities, our focus is Salesforce Education Cloud.',
                 icon: (
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                     <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M7 8l3 3-3 3M13 14h4"/>
