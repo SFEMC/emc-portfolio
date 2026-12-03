@@ -72,7 +72,7 @@ export default function Home() {
                 to: '/design-authority',
               },
               {
-                title: 'Technology and Product Delivery',
+                title: 'Platform Implementation and Product Delivery',
                 body: 'We design the service, own the build and prepare your staff for go-live, so the platform you buy works for the people who use it.',
                 cta: 'Explore delivery',
                 to: '/delivery',
