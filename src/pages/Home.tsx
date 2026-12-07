@@ -72,7 +72,7 @@ export default function Home() {
               },
               {
                 title: 'Platform Implementation and Product Delivery',
-                body: 'We design the service, own the build and prepare your staff for go-live, so the platform you buy or build works for the people who use it.',
+                body: 'We design the service and own the backlog your build team works from, so the platform you buy or build works for the people who use it.',
                 cta: 'Explore delivery',
                 to: '/delivery',
               },
@@ -122,15 +122,15 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. CAPABILITIES — 3 capability cards */}
+      {/* 3. HOW WE WORK: two discipline cards */}
       <section className="section-surface border-t border-[color:var(--border-light)]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
-          <span className="eyebrow mb-6" data-reveal>What we do</span>
+          <span className="eyebrow mb-6" data-reveal>How we work</span>
           <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6" data-reveal>
-            Capabilities.
+            Two disciplines behind both offers.
           </h2>
           <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-14" data-reveal>
-            The capabilities we bring to every engagement.
+            We bring product management and service design to every engagement, whether you buy design authority, platform delivery or both.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-7" data-reveal-stagger>
             {[
@@ -149,24 +149,6 @@ export default function Home() {
                 icon: (
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                     <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
-                  </svg>
-                ),
-              },
-              {
-                title: 'Delivery leadership',
-                body: 'We lead multidisciplinary teams from discovery through to live. We run controlled prototypes to test assumptions before committing resource.',
-                icon: (
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
-                  </svg>
-                ),
-              },
-              {
-                title: 'Platform implementation',
-                body: 'We take the product owner, delivery manager, business analyst and service design roles on SaaS implementations and custom builds, from blueprint to go-live. We lead the change management and business readiness that go with them. For universities, our focus is Salesforce Education Cloud.',
-                icon: (
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M7 8l3 3-3 3M13 14h4"/>
                   </svg>
                 ),
               },

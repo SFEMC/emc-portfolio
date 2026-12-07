@@ -9,7 +9,7 @@
     "repoUrl": "",
     "detail": {
       "what": "A web app that helps people with dietary needs (coeliac, vegan, halal, kosher, dairy-free, nut-free, and more) find restaurants, cafes and takeaways across the UK. Users can search an interactive map, filter by dietary type, leave diet-specific reviews, upload photos, and save venues to personal lists. Venue owners can claim their listing and respond to reviews.",
-      "how": "The map uses MapLibre GL JS with free CartoCDN tiles. Venues are searched using PostGIS spatial queries — ST_DWithin for radius search and ST_Distance for distance calculation — which keeps the map fast across 120,000+ records. Dietary tags are inferred from venue names (e.g. 'kebab' maps to halal, 'sushi' to pescatarian) and then refined through community confirmation. A tag earns a 'verified' badge after 3 independent users confirm it. Reviews are diet-specific — a venue's vegan score is independent of its halal score.",
+      "how": "The map uses MapLibre GL JS with free CartoCDN tiles. PostGIS spatial queries find venues within a radius and measure distance, which keeps the map fast across 120,000+ records. The app suggests dietary tags from venue data, and users confirm them. A tag earns a 'verified' badge once three users confirm it. Users review each diet on its own, so a venue's vegan score stands apart from its halal score.",
       "built": "Built conversationally with Claude Code over a weekend. Started from a detailed product requirements document covering features, data strategy, GDPR compliance, and technical architecture. The FSA data pipeline iterates through all 363 UK local authorities, fetching and normalising restaurant data. Originally used Turso (SQLite) but hit the row-read limit during seeding — migrated to Neon Postgres with PostGIS for proper spatial indexing. Google Geocoding API powers the address search.",
       "hosting": "Vercel (Next.js 16), Neon PostgreSQL with PostGIS extension, Google Geocoding API. All free tier.",
       "bots": "No bots — browser-based only.",
@@ -53,35 +53,35 @@
   {
     "title": "EMC Portfolio",
     "date": "2026-03-31",
-    "summary": "This site. A multi-page consulting portfolio with dedicated Experience, Articles, Projects, and Resources sections. Articles render inline from markdown with tag filtering.",
+    "summary": "This site. Pages for each offer, articles in markdown with tag filtering, and a curated reading list.",
     "tags": ["React", "TypeScript", "Tailwind", "Vite", "Vercel"],
     "category": "Code",
     "liveUrl": "",
     "repoUrl": "",
     "detail": {
-      "what": "The site you're on now. A multi-page portfolio for Eddystone Mersey Consulting with dedicated sections for Experience, Articles, Projects, and Resources. Articles render inline from markdown with tag filtering. Projects break down each side project with what it does, how it works, what it's built with and where it's hosted. Resources pulls live RSS feeds from service design, higher education, and AI communities so the reading list stays current without manual updates.",
-      "how": "Single-page app with React Router (HashRouter). Articles are stored as markdown files with YAML frontmatter — drop a .md file in a folder and it appears on the site with tag filtering and click-to-expand reading. Experience and projects are data-driven from JSON files. The Resources page fetches live RSS feeds via a serverless proxy, parses XML, and displays the latest posts. External articles are supported via a separate JSON file for pieces published on LinkedIn, Medium, or elsewhere.",
+      "what": "This site. Pages for each offer, articles in markdown with tag filtering, and a curated reading list. Built with React and Vite and hosted on Vercel.",
+      "how": "A single-page app with React Router. Each article is a markdown file with YAML frontmatter: add a file and the article appears with its tags. JSON files hold the project write-ups. The Resources page holds a fixed reading list that Samuel curates.",
       "built": "Built iteratively with Claude Code over several sessions. Started as a simple landing page and evolved into a full multi-page portfolio. The articles system supports both local markdown content and external links, with automatic source detection for LinkedIn, Medium, and other platforms.",
-      "hosting": "Vercel (static site via Vite build). Custom domain at eddystonemersey.com. Serverless function for RSS feed proxy.",
+      "hosting": "Vercel (static site from a Vite build). Custom domain at eddystonemersey.com.",
       "bots": "None.",
-      "stack": ["React 18", "TypeScript", "Tailwind CSS 4", "Vite", "React Router", "Vercel", "marked", "date-fns", "lucide-react", "Motion"]
+      "stack": ["React 18", "TypeScript", "Tailwind CSS", "Vite", "React Router", "GSAP", "marked", "Vercel"]
     }
   },
   {
     "title": "Base Physiotherapy",
     "date": "2025-06-01",
-    "summary": "Website for a physiotherapy practice.",
-    "tags": ["Web Development"],
+    "summary": "Website for a physiotherapy practice in Plymouth.",
+    "tags": ["Next.js", "Sanity", "Vercel"],
     "category": "Code",
     "liveUrl": "",
     "repoUrl": "",
     "detail": {
       "what": "A professional website for a physiotherapy practice, designed to present services clearly and make it easy for patients to get in touch.",
-      "how": "Clean, responsive design focused on accessibility and clarity. Fast-loading static site optimised for mobile — most patients find it through local search.",
-      "built": "Built as a freelance project alongside consulting work.",
+      "how": "Next.js pages with content held in Sanity, so the practice can update the site without a developer. The design puts mobile first, since most patients find the practice through local search.",
+      "built": "A freelance build for a friend's practice, alongside consulting work.",
       "hosting": "Vercel.",
       "bots": "None.",
-      "stack": ["HTML", "CSS", "JavaScript", "Vercel"]
+      "stack": ["Next.js", "Sanity", "Vercel"]
     }
   }
 ]

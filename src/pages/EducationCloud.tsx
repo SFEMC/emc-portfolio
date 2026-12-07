@@ -61,7 +61,7 @@ export default function EducationCloud() {
           <h2 className={H2} data-reveal>Where Education Cloud projects struggle.</h2>
           <div className={`${BODY} space-y-5`}>
             <p data-reveal>
-              Education Cloud arrives with a standard data model for applicants, students and programmes. Your admissions routes, partner arrangements and compliance checks grew over years. Few of them match it. Somebody has to design how your service fits the platform. On most projects nobody owns that job.
+              Education Cloud arrives with a standard data model for applicants, students and programmes. Your admissions routes, partner arrangements and compliance checks grew over years. Few of them match it. Somebody has to design how your service fits the platform. On many projects that job falls between the partner and the university.
             </p>
             <p data-reveal>
               Your implementation partner knows Salesforce. Your staff know the current process. The person who designs the space between the two decides whether applicants and staff get a better service or the old problems in a new system.

@@ -11,7 +11,7 @@ export default function Footer() {
               <img src="/logo-white.png" alt="Eddystone Mersey Consulting" className="h-16 w-auto" />
             </Link>
             <p className="italic text-[#A9B4C6] mt-5 text-[16px] leading-relaxed max-w-[320px]">
-              A senior consultancy for public-sector delivery.
+              Design authority and platform delivery for UK government and universities.
             </p>
           </div>
 

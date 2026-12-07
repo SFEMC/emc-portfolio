@@ -50,7 +50,7 @@ export default function Projects() {
         <div className="col-span-12 md:col-span-10">
           <p className="eyebrow mb-6">Side projects</p>
           <h1 className="font-display text-[44px] md:text-[64px] lg:text-[80px] leading-[1.02] tracking-tight text-navy font-bold mb-8">
-            Things we build for the fun of it.
+            What we build to stay close to the technology.
           </h1>
           <p className="text-[18px] md:text-[19px] text-muted leading-relaxed max-w-2xl">
             We build things outside client work to stay sharp and learn new tools. These are hobby projects, experiments with AI-assisted development that keep us close to the technology our delivery teams work with.

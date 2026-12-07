@@ -21,14 +21,14 @@ const startHere: BookCard[] = [
 
 const books: BookCard[] = [
   // Service Design
-  { category: 'Service Design', title: 'Good Services', author: 'Lou Downe', description: 'Lou Downe, former Head of Design at GDS, sets out 15 principles for designing services that work for users. I use these principles to assess admissions, enrolment and partner-facing services.', url: 'https://good.services/' },
+  { category: 'Service Design', title: 'Good Services', author: 'Lou Downe', description: 'Lou Downe, former Head of Design at GDS, sets out 15 principles for designing services that work for users. We use these principles to assess services end to end.', url: 'https://good.services/' },
   { category: 'Service Design', title: 'This Is Service Design Doing', author: 'Stickdorn, Hormess, Lawrence, Schneider', description: 'A practical methods handbook covering workshops, prototyping, journey mapping and implementation. Teams pick up specific techniques for running discovery sessions or mapping end-to-end student journeys.', url: 'https://www.thisisservicedesigndoing.com/' },
   { category: 'Service Design', title: 'This Is Service Design Thinking', author: 'Marc Stickdorn, Jakob Schneider', description: 'The foundational companion to Doing. Covers the mindset and theory behind service design. Read this first if the approach is new to you.', url: 'https://www.thisisservicedesignthinking.com/' },
   { category: 'Service Design', title: 'Service Design for Business', author: 'Reason, Løvlie, Brand Flu (Livework)', description: 'Connects service design methods to commercial and organisational outcomes. Useful when you need to build a business case for investing in service improvement.', url: 'https://www.liveworkstudio.com/book' },
   { category: 'Service Design', title: 'Product in Service', author: 'Scott Colfer', description: 'A short, sharp manifesto for pragmatic product management in complex services. Draws on work across local and central government, the NHS, education and charities.', url: 'https://scottcolfer.com/ProductInService/' },
 
   // Strategy
-  { category: 'Strategy', title: 'Playing to Win', author: 'A.G. Lafley, Roger Martin', description: 'A strategy framework built around five questions: where to play, how to win, what capabilities you need and what management systems to build. Apply it to decisions about which markets to serve and how to differentiate.', url: 'https://rogerlmartin.com/lets-read/playing-to-win' },
+  { category: 'Strategy', title: 'Playing to Win', author: 'A.G. Lafley, Roger Martin', description: 'A strategy framework built around five questions: what winning looks like, where to play, how to win, what capabilities you need and what management systems to build. Apply it to decisions about which markets to serve and how to differentiate.', url: 'https://rogerlmartin.com/lets-read/playing-to-win' },
   { category: 'Strategy', title: 'The Design of Business', author: 'Roger Martin', description: 'Martin argues that organisations gain competitive advantage by moving from analytical thinking to design thinking. Relevant when leadership needs to treat design as a strategic capability rather than a cosmetic function.', url: 'https://rogerlmartin.com/lets-read/the-design-of-business' },
   { category: 'Strategy', title: 'Competing Against Luck', author: 'Christensen, Hall, Dillon, Duncan', description: 'The Jobs to Be Done framework in full. Reframes competitive advantage around what users need to accomplish. Apply it to understand why students and partners choose your institution over alternatives.', url: 'https://www.christenseninstitute.org/books/competing-against-luck/' },
   { category: 'Strategy', title: 'Change by Design', author: 'Tim Brown', description: 'Tim Brown of IDEO explains how organisations embed design thinking as a strategic tool. A good starting point for leaders who want to understand what design-led means in practice.', url: 'https://www.ideo.com/journal/change-by-design' },
@@ -36,7 +36,7 @@ const books: BookCard[] = [
   { category: 'Strategy', title: 'Competitive Advantage by Design', author: 'Public Digital', description: 'Public Digital explores how design-led approaches create lasting institutional advantage. Draws on public sector and commercial examples.', url: 'https://public.digital/pd-insights/publications' },
 
   // Transformation
-  { category: 'Transformation', title: 'Digital Transformation at Scale', author: 'Greenway, Terrett, Bracken, Loosemore', description: 'Written by the team who built GDS. Covers what leaders need to know about digital transformation in large institutions, from governance to culture. Directly applicable to multi-campus expansion and institutional reform.', url: 'https://public.digital/pd-books' },
+  { category: 'Transformation', title: 'Digital Transformation at Scale', author: 'Greenway, Terrett, Bracken, Loosemore', description: 'Written by the team who built GDS. Covers what leaders need to know about digital transformation in large institutions, from governance to culture. Applies to any large institution going through reform.', url: 'https://public.digital/pd-books' },
   { category: 'Transformation', title: 'Technology for Transformation', author: 'Public Digital', description: "Public Digital's guide to making technology decisions that support transformation rather than constrain it. Useful when evaluating platforms and systems.", url: 'https://public.digital/pd-books/pd-technology-book' },
   { category: 'Transformation', title: 'Test and Learn', author: 'Public Digital', description: 'A short, practical guide to running experiments and pilots before committing to large-scale delivery. Apply it when you want to reduce risk on new initiatives by testing assumptions early.', url: 'https://public.digital/pd-books/test-and-learn' },
   { category: 'Transformation', title: 'Leading Public Design', author: 'Christian Bason', description: 'Bason, former head of MindLab in Denmark, examines how public sector leaders create the conditions for design and innovation. Read this when your challenge is senior buy-in rather than method.', url: 'https://policy.bristoluniversitypress.co.uk/leading-public-design' },
@@ -46,7 +46,7 @@ const books: BookCard[] = [
 
   // Systems & Org Design
   { category: 'Systems & Org Design', title: 'Thinking in Systems', author: 'Donella Meadows', description: 'Meadows provides mental models for understanding feedback loops, delays and unintended consequences. Read this to see why optimising one part of a service can damage another.', url: 'https://donellameadows.org/thinking-in-systems-book/' },
-  { category: 'Systems & Org Design', title: 'Team Topologies', author: 'Skelton, Pais', description: 'Treats organisational structure as a design problem. Offers four team types and three interaction modes. Use it when deciding how to structure teams and capabilities across multiple campuses.', url: 'https://teamtopologies.com/book' },
+  { category: 'Systems & Org Design', title: 'Team Topologies', author: 'Skelton, Pais', description: 'Treats organisational structure as a design problem. Offers four team types and three interaction modes. Use it when deciding how to structure teams and capabilities.', url: 'https://teamtopologies.com/book' },
   { category: 'Systems & Org Design', title: 'The Art of Action', author: 'Stephen Bungay', description: 'Bungay applies military strategy principles to business, arguing for clarity of intent and decentralised execution. Useful when leaders want to set direction without micromanaging delivery.', url: 'https://www.hachette.co.uk/titles/stephen-bungay/the-art-of-action/9781857885590/' },
   { category: 'Systems & Org Design', title: 'Wardley Maps', author: 'Simon Wardley', description: 'A free, open strategy tool that maps value chains by evolution stage. Helps you see where to invest, where to use commodity platforms and where competitors will move next.', url: 'https://learnwardleymapping.com/' },
 
@@ -218,10 +218,10 @@ export default function Resources() {
             <section className="mb-20" data-reveal-stagger>
               <div className="flex items-end justify-between mb-3 gap-6 flex-wrap">
                 <span className="eyebrow">Start here</span>
-                <span className="text-[13px] text-[var(--grey-text)]">{startHere.length} essentials</span>
+                <span className="text-[13px] text-[var(--grey-text)]">{startHere.length} books</span>
               </div>
               <p className="text-[15px] text-[var(--grey-text)] leading-relaxed max-w-2xl mb-8">
-                Five books that shape how we think about services, transformation and strategy. Read these first.
+                Six books that shape how we think about services, transformation and strategy. Read these first.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {startHere.map(renderCard)}

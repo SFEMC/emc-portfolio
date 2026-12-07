@@ -93,7 +93,7 @@ export default function Delivery() {
   useRevealOnScroll()
   usePageMeta(
     'Platform Implementation and Product Delivery | EMC',
-    'Service-led delivery for SaaS platforms and custom builds. We design the service and own the build, so the platform works for the people who use it.'
+    'Service-led delivery for SaaS platforms and custom builds. We design the service and own the backlog, so the platform works for the people who use it.'
   )
 
   // Support links such as /delivery#how-we-deliver from other pages
@@ -118,9 +118,6 @@ export default function Delivery() {
           <h1 className="text-white text-[44px] sm:text-[60px] md:text-[76px] font-semibold leading-[1.04] tracking-[-0.03em] mt-5 mb-6" data-reveal>
             Platform Implementation and Product Delivery.
           </h1>
-          <p className="text-white text-[20px] md:text-[24px] font-semibold mb-3" data-reveal>
-            Service-led delivery for SaaS platforms and custom builds.
-          </p>
           <p className="italic text-[18px] md:text-[20px] text-[var(--gold)] max-w-2xl mx-auto mb-12" data-reveal>
             Whether you buy a platform or build your own, we make sure it works for the people who use it.
           </p>
@@ -157,7 +154,7 @@ export default function Delivery() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 text-center w-full">
           <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto mb-8" data-reveal />
           <p className="text-white text-[36px] md:text-[60px] font-semibold tracking-[-0.02em] leading-[1.08] max-w-3xl mx-auto" data-reveal>
-            We design the service and own the build.
+            We design the service and own the backlog your build team works from.
           </p>
           <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto mt-8" data-reveal />
         </div>

@@ -15,6 +15,7 @@ import ArtOfSystemicDesignArticle from './pages/ArtOfSystemicDesignArticle'
 import EyesWideOpen from './pages/EyesWideOpen'
 import EyesWideOpenEssay from './pages/EyesWideOpenEssay'
 import Collections from './pages/Collections'
+import NotFound from './pages/NotFound'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import PageTransition from './components/PageTransition'
@@ -47,6 +48,8 @@ function AnimatedRoutes() {
         <Route path="/art-of-systemic-design/:slug" element={<ArtOfSystemicDesignArticle />} />
         <Route path="/eyes-wide-open" element={<EyesWideOpen />} />
         <Route path="/eyes-wide-open/:slug" element={<EyesWideOpenEssay />} />
+        {/* Catch-all: any unknown address shows the not-found page */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </PageTransition>
   )

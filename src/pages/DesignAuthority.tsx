@@ -225,7 +225,7 @@ export default function DesignAuthority() {
             Systemic Service Design for Complex Transformation.
           </p>
           <p className="italic text-[18px] md:text-[20px] text-[var(--gold)] max-w-2xl mx-auto mb-12" data-reveal>
-            Ensuring the success of your transformation portfolio.
+            We make sure your transformation programmes add up to one service.
           </p>
           <div className="w-16 h-[2px] bg-[var(--gold)] mx-auto mb-12" data-reveal />
           <div className="flex justify-center" aria-hidden="true">
@@ -251,7 +251,7 @@ export default function DesignAuthority() {
               Organisations organise around teams and systems, not around the services their users experience. Each team runs its part. The user's journey crosses multiple teams, external bodies and systems that no single department controls. Nobody maps the journey end to end.
             </p>
             <p data-reveal>
-              Take a university. Admissions owns admissions. But a student's experience of admitting to a course crosses the admissions team, academic programme teams, finance, IT, accommodation, accreditation bodies and partner institutions. When you start thinking in services, you see the handoffs, the gaps where users wait and the decisions that land on someone in a different part of the organisation.
+              Take a university. Admissions owns admissions. But a student's experience of applying for a course crosses the admissions team, academic programme teams, finance, IT, accommodation, accreditation bodies and partner institutions. When you start thinking in services, you see the handoffs, the gaps where users wait and the decisions that land on someone in a different part of the organisation.
             </p>
           </div>
 
@@ -481,8 +481,8 @@ export default function DesignAuthority() {
             <div className="relative w-[320px] h-[320px] shrink-0">
               <svg viewBox="0 0 320 320" className="absolute inset-0 w-full h-full" aria-hidden="true">
                 <circle ref={loopCircleRef} cx="160" cy="160" r="120" fill="none" stroke="var(--navy)" strokeWidth="1.5" strokeDasharray="5 6" opacity="0.45" />
-                <text x="160" y="155" textAnchor="middle" fill="var(--gold)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">REPEAT UNTIL</text>
-                <text x="160" y="172" textAnchor="middle" fill="var(--gold)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">CONFIDENT</text>
+                <text x="160" y="155" textAnchor="middle" fill="var(--gold-text)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">REPEAT UNTIL</text>
+                <text x="160" y="172" textAnchor="middle" fill="var(--gold-text)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">CONFIDENT</text>
               </svg>
               <div ref={loopNodesRef}>
                 {/* Three steps of the prototype mindset, spaced evenly round the loop */}
