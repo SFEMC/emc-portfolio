@@ -253,7 +253,7 @@ export default function Delivery() {
       </section>
 
       {/* 6. OUR WORK */}
-      <section className="section-light border-t border-[color:var(--border-light)]">
+      <section id="our-work" className="section-light border-t border-[color:var(--border-light)] scroll-mt-24">
         <div className={WRAP}>
           <span className="eyebrow mb-6" data-reveal>Our work</span>
           <h2 className={`${H2} mb-14`} data-reveal>Where we have delivered.</h2>

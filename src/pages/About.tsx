@@ -42,7 +42,7 @@ export default function About() {
             </div>
             <div className="md:col-span-8 text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed space-y-5">
               <p>
-                Samuel's team won a Real Innovation Technology Award for transforming how a government department processes applications. He spent seven years working on transformation at that department, starting as an apprentice in operations and leaving as an established product owner. He went on to manage service design and delivery at a major government department.
+                Samuel spent seven years at HM Land Registry, starting as an apprentice in operations and leaving as a product owner. His team won a Real Innovation Technology Award for transforming how the department processes applications. At DEFRA he led the service design and delivery of the Windsor Framework Pet Travel Scheme, a £10m+ service, from inception to live. He now works as design authority and product owner on a UK university's move to Salesforce Education Cloud.
               </p>
               <p>
                 Through his work, he designs services and the systems they run inside. He traces what breaks back to the incentives, governance structures and feedback loops that produce it. He prototypes and iterates before anyone commits resource. He builds the operating model, develops strategy and stays until the service goes live.

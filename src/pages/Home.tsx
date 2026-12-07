@@ -6,8 +6,7 @@ import { useRevealOnScroll, gsap, prefersReducedMotion } from '../hooks/useScrol
 
 /**
  * Homepage — concise 5-section company introduction.
- * Hero, the offer (Design Authority), the lead consultant, writing, contact.
- * Design Authority lives on its own showpiece page; the home page funnels to it.
+ * Hero, the two offers, proof, capabilities, writing, contact.
  */
 export default function Home() {
   useRevealOnScroll()
@@ -31,11 +30,11 @@ export default function Home() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 text-center w-full">
           <img src="/logo-white.png" alt="Eddystone Mersey Consulting" className="h-28 md:h-36 w-auto mx-auto mb-10" data-reveal />
           <div ref={heroLine} className="w-16 h-[2px] bg-[var(--gold)] mx-auto mb-8" />
-          <h1 className="text-white text-[44px] sm:text-[56px] md:text-[68px] font-semibold leading-[1.06] tracking-[-0.025em] max-w-4xl mx-auto mb-6" data-reveal>
-            Systemic Service Design and Delivery.
+          <h1 className="text-white text-[40px] sm:text-[52px] md:text-[62px] font-semibold leading-[1.08] tracking-[-0.025em] max-w-4xl mx-auto mb-6" data-reveal>
+            Design authority and platform delivery for UK government and universities.
           </h1>
           <p className="italic text-[20px] md:text-[22px] text-[#A9B4C6] max-w-2xl mx-auto mb-10" data-reveal>
-            Product Management. Service Design. Delivery Leadership.
+            We hold the service view across your transformation and own the delivery of the platforms you buy or build.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap" data-reveal>
             <a href="#offers" className="btn-primary">
@@ -93,6 +92,33 @@ export default function Home() {
           <p className="max-w-[680px] text-navy text-[18px] md:text-[19px] font-semibold leading-relaxed mt-12" data-reveal>
             You can take either on its own, or both in one role from the decision to go-live.
           </p>
+        </div>
+      </section>
+
+      {/* 2b. PROOF — where we have delivered */}
+      <section className="section-navy on-dark">
+        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 md:py-24">
+          <span className="eyebrow mb-6" data-reveal>Our work</span>
+          <h2 className="text-white text-[32px] md:text-[40px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-12" data-reveal>
+            Where we have delivered.
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10" data-reveal-stagger>
+            {[
+              { tag: 'A UK university. In delivery.', title: 'Admissions on Salesforce Education Cloud', body: 'Samuel works as product owner and service designer as the university moves its whole admissions service onto Education Cloud.' },
+              { tag: 'DEFRA. Live.', title: 'Windsor Framework Pet Travel Scheme', body: 'Samuel led the service design and delivery of a £10m+ service from inception to live, across government, port operators and the EU.' },
+              { tag: 'HM Land Registry. Seven years.', title: 'Product management', body: "Samuel's team won a Real Innovation Technology Award for a 40% improvement in operational efficiency." },
+            ].map((w) => (
+              <div key={w.title} className="border-t border-white/20 pt-6" data-reveal>
+                <p className="text-[12px] font-semibold tracking-[0.14em] uppercase text-[var(--gold)] mb-3">{w.tag}</p>
+                <h3 className="text-white text-[20px] font-semibold leading-snug mb-3">{w.title}</h3>
+                <p className="text-[#A9B4C6] text-[15px] leading-relaxed">{w.body}</p>
+              </div>
+            ))}
+          </div>
+          <Link to="/delivery#our-work" className="inline-flex items-center gap-2 mt-12 text-[var(--gold)] font-semibold text-[15px] hover:opacity-80" data-reveal>
+            See our work in full
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </Link>
         </div>
       </section>
 
@@ -191,7 +217,7 @@ export default function Home() {
             Let's talk.
           </h2>
           <p className="text-[#A9B4C6] text-[18px] md:text-[19px] leading-relaxed max-w-2xl mx-auto mb-10" data-reveal>
-            If your organisation is transforming and nobody holds the service and system view, we should have a conversation.
+            If you are transforming, buying a platform or recovering one that does not work, we should talk.
           </p>
           <CalendlyButton className="btn-primary">
             Book a call

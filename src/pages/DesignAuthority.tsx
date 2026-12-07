@@ -14,7 +14,7 @@ const scenarios = [
     tier: {
       name: 'Embedded design authority',
       ol: 'Tier 1',
-      what: 'Our consultant embeds across your workstreams as product manager and service design lead while holding the governance view across all of them. We design the future state operating model and blueprint end-to-end journeys. We trace what breaks back to the incentives, governance structures and feedback loops that produce it. We write the user-centred requirements your delivery teams build from and test the riskiest assumptions through controlled prototypes before you commit resource. We coach your staff on systemic service design and train a successor so you keep the capability after we leave.',
+      what: 'Samuel embeds across your workstreams as product manager and service design lead while holding the governance view across all of them. We design the future state operating model and blueprint end-to-end journeys. We trace what breaks back to the incentives, governance structures and feedback loops that produce it. We write the user-centred requirements your delivery teams build from and test the riskiest assumptions through controlled prototypes before you commit resource. We coach your staff on systemic service design and train a successor so you keep the capability after we leave.',
       get: [
         'Governance and delivery in one role, with the systemic service view',
         'Future state operating model',
@@ -318,179 +318,8 @@ export default function DesignAuthority() {
         </div>
       </section>
 
-      {/* 4. STATEMENT */}
-      <section className="section-navy on-dark min-h-[60vh] flex items-center">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 text-center w-full">
-          <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto mb-8" data-reveal />
-          <p className="text-white text-[36px] md:text-[60px] font-semibold tracking-[-0.02em] leading-[1.08] max-w-3xl mx-auto" data-reveal>
-            Design authority holds both views.
-          </p>
-          <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto mt-8" data-reveal />
-        </div>
-      </section>
-
-      {/* 5. THE FUNNEL */}
-      <section className="section-light">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
-          <span className="eyebrow mb-6" data-reveal>The mechanism</span>
-          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
-            How design authority works.
-          </h2>
-          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
-            We funnel every design and service decision through a single point. We read the system around each decision: which teams does it affect, which incentives does it change, which feedback loops does it create or break. We check it against active delivery and the operating model. We route it to the right table with a written recommendation. We make the decisions we can and log them. Where we cannot, we hold the change and escalate with a recommendation for the appropriate board.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-            <div ref={funnelInputsRef} className="md:col-span-4 flex flex-col gap-3">
-              {['Workstream A', 'Workstream B', 'External body', 'Programme board'].map((input) => (
-                <div key={input} data-funnel-input className="border border-navy rounded-full px-6 py-3 text-center bg-white">
-                  <span className="text-[15px] font-medium text-navy">{input}</span>
-                </div>
-              ))}
-            </div>
-            <div className="md:col-span-4 flex flex-col items-center">
-              <p className="text-[13px] font-semibold text-navy mb-3 text-center">All design &amp; service decisions</p>
-              <svg viewBox="0 0 220 200" className="w-full max-w-[260px] h-auto" aria-hidden="true">
-                <path ref={funnelPathRef} d="M 10 10 L 210 10 L 130 140 L 130 190 L 90 190 L 90 140 Z" fill="none" stroke="var(--navy)" strokeWidth="2" strokeLinejoin="round" />
-                <text x="110" y="80" textAnchor="middle" fill="var(--navy)" fontSize="14" fontWeight="600" fontFamily="Inter">Design authority</text>
-                <text x="110" y="98" textAnchor="middle" fill="var(--grey-text)" fontSize="11" fontFamily="Inter">The triage point</text>
-                <line x1="90" y1="115" x2="130" y2="115" stroke="var(--gold)" strokeWidth="2" />
-              </svg>
-            </div>
-            <div ref={funnelOutputsRef} className="md:col-span-4 flex flex-col gap-3">
-              {[
-                { title: 'Decide and log', sub: 'We make the call and record it.', colour: '#5BA56B' },
-                { title: 'Hold and flag', sub: 'Conflicts with active delivery.', colour: '#C9A44B' },
-                { title: 'Escalate with recommendation', sub: 'Route to the appropriate board.', colour: 'var(--navy)' },
-              ].map((out) => (
-                <div key={out.title} data-funnel-output className="border border-navy rounded-lg px-4 py-3 bg-white flex items-start gap-3">
-                  <span className="w-2.5 h-2.5 rounded-full mt-1.5 shrink-0" style={{ background: out.colour }} />
-                  <div>
-                    <p className="text-[15px] font-semibold text-navy leading-snug">{out.title}</p>
-                    <p className="text-[13px] text-[var(--grey-text)] mt-0.5">{out.sub}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. START WITH THE STUDENT */}
+      {/* 3b. ENGAGEMENT CHOOSER: straight after the problem, so buyers see the offer early */}
       <section className="section-light border-t border-[color:var(--border-light)]">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
-          <span className="eyebrow mb-6" data-reveal>The principle</span>
-          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
-            Start with the end user.
-          </h2>
-          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
-            Human-centred service design sits at the core of everything we do. Every governance decision starts from the end user and works back through the teams who deliver the service and the systems those teams operate within. We write design and delivery principles the organisation adopts as its standard. Teams check their work against these principles across every workstream.
-          </p>
-          <div className="text-center max-w-4xl mx-auto pt-6 pb-2">
-            <p className="text-[32px] md:text-[48px] font-semibold tracking-[-0.02em] leading-tight">
-              <span className="text-navy" data-reveal>Every governance decision </span>
-              <span className="text-[var(--gold)]" data-reveal>starts from the end user.</span>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 7. TEST BEFORE YOU COMMIT */}
-      <section className="section-light border-t border-[color:var(--border-light)]">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
-          <span className="eyebrow mb-6" data-reveal>The method</span>
-          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
-            Test before you commit.
-          </h2>
-          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
-            We run controlled prototypes to test assumptions before teams commit resource. We test, learn and grow each idea until the evidence is there. Each cycle teaches you what to change before you start the next, so you build the right thing first time and avoid rework and wasted spend.
-          </p>
-          <p className="text-[12px] font-semibold tracking-[0.18em] uppercase text-[var(--gold)] text-center mb-8" data-reveal>The prototype mindset</p>
-          <div ref={loopContainerRef} className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10">
-            <div className="relative w-[320px] h-[320px] shrink-0">
-              <svg viewBox="0 0 320 320" className="absolute inset-0 w-full h-full" aria-hidden="true">
-                <circle ref={loopCircleRef} cx="160" cy="160" r="120" fill="none" stroke="var(--navy)" strokeWidth="1.5" strokeDasharray="5 6" opacity="0.45" />
-                <text x="160" y="155" textAnchor="middle" fill="var(--gold)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">REPEAT UNTIL</text>
-                <text x="160" y="172" textAnchor="middle" fill="var(--gold)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">CONFIDENT</text>
-              </svg>
-              <div ref={loopNodesRef}>
-                {/* Three steps of the prototype mindset, spaced evenly round the loop */}
-                <div data-loop-node className="absolute left-1/2 top-[calc(50%-120px)] -translate-x-1/2 -translate-y-1/2 bg-white border border-navy rounded-md px-5 py-2.5">
-                  <span className="text-[15px] font-semibold text-navy">Test</span>
-                </div>
-                <div data-loop-node className="absolute left-[calc(50%+104px)] top-[calc(50%+60px)] -translate-x-1/2 -translate-y-1/2 bg-white border border-navy rounded-md px-5 py-2.5">
-                  <span className="text-[15px] font-semibold text-navy">Learn</span>
-                </div>
-                <div data-loop-node className="absolute left-[calc(50%-104px)] top-[calc(50%+60px)] -translate-x-1/2 -translate-y-1/2 bg-white border border-navy rounded-md px-5 py-2.5">
-                  <span className="text-[15px] font-semibold text-navy">Grow</span>
-                </div>
-              </div>
-            </div>
-            <div className="flex items-center gap-4">
-              <svg width="48" height="20" viewBox="0 0 48 20" className="text-[var(--gold)]" aria-hidden="true">
-                <path ref={loopArrowRef} d="M 0 10 L 38 10" stroke="currentColor" strokeWidth="2" fill="none" />
-                <polygon points="48,10 38,5 38,15" fill="currentColor" />
-              </svg>
-              <div ref={loopCommitRef} className="border-2 border-[var(--gold)] rounded-md px-6 py-3 bg-white">
-                <span className="text-[16px] font-semibold text-navy">Commit resource</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 8. BUILD FOR THE FUTURE */}
-      <section className="section-light border-t border-[color:var(--border-light)]">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
-          <span className="eyebrow mb-6" data-reveal>The legacy</span>
-          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
-            Build for the future.
-          </h2>
-          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
-            We write the principles your organisation adopts as its standard, coach your staff on systemic service design and train a successor. Your teams think in services and systems, your governance catches conflicts and your investment delivers what users need.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-6 md:gap-8 items-stretch">
-            <div ref={handoverLeftRef} className="bg-navy rounded-lg p-8 flex flex-col">
-              <p className="text-[var(--gold)] text-[12px] font-semibold tracking-[0.18em] uppercase mb-4">During</p>
-              <h3 className="text-white text-[24px] font-semibold mb-3">Our engagement</h3>
-              <p className="text-white/75 text-[15px] leading-relaxed">
-                We design the operating model, blueprint journeys, write principles and lead delivery, coaching your teams alongside the work.
-              </p>
-            </div>
-            <div ref={handoverArrowRef} className="flex md:flex-col items-center justify-center gap-3 py-4 md:py-0">
-              <div className="w-12 h-12 rounded-full border-2 border-[var(--gold)] flex items-center justify-center">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <line x1="5" y1="12" x2="19" y2="12" />
-                  <polyline points="12 5 19 12 12 19" />
-                </svg>
-              </div>
-              <p className="text-[var(--gold)] text-[11px] font-semibold tracking-[0.18em] uppercase text-center">Clean<br className="hidden md:block" /> handover</p>
-            </div>
-            <div ref={handoverRightRef} className="bg-white border border-[color:var(--border-card)] rounded-lg p-8 flex flex-col">
-              <p className="text-[var(--gold)] text-[12px] font-semibold tracking-[0.18em] uppercase mb-4">After</p>
-              <h3 className="text-navy text-[24px] font-semibold mb-3">Your capability</h3>
-              <p className="text-[var(--grey-text)] text-[15px] leading-relaxed">
-                A trained successor holds the role. The principles, artefacts and methodology stay with your organisation and keep working.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 9. STATEMENT 2 */}
-      <section className="section-navy on-dark min-h-[60vh] flex items-center">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 text-center w-full">
-          <p className="text-white text-[28px] md:text-[48px] font-semibold tracking-[-0.02em] leading-tight" data-reveal>
-            The user experience.
-          </p>
-          <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto my-8" data-reveal />
-          <p className="text-white text-[28px] md:text-[48px] font-semibold tracking-[-0.02em] leading-tight" data-reveal>
-            Your investment.
-          </p>
-        </div>
-      </section>
-
-      {/* 10. INTERACTIVE ENGAGEMENT CHOOSER */}
-      <section className="section-light">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
           <span className="eyebrow mb-6" data-reveal>Engagements</span>
           <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-3 max-w-[760px]" data-reveal>
@@ -580,17 +409,157 @@ export default function DesignAuthority() {
         </div>
       </section>
 
+      {/* 4. STATEMENT */}
+      <section className="section-navy on-dark min-h-[60vh] flex items-center">
+        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 text-center w-full">
+          <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto mb-8" data-reveal />
+          <p className="text-white text-[36px] md:text-[60px] font-semibold tracking-[-0.02em] leading-[1.08] max-w-3xl mx-auto" data-reveal>
+            Design authority holds both views.
+          </p>
+          <div className="w-14 h-[2px] bg-[var(--gold)] mx-auto mt-8" data-reveal />
+        </div>
+      </section>
+
+      {/* 5. THE FUNNEL */}
+      <section className="section-light">
+        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
+          <span className="eyebrow mb-6" data-reveal>The mechanism</span>
+          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
+            How design authority works.
+          </h2>
+          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
+            We funnel every design and service decision through a single point. We read the system around each decision: which teams does it affect, which incentives does it change, which feedback loops does it create or break. We check it against active delivery and the operating model. We route it to the right table with a written recommendation. We make the decisions we can and log them. Where we cannot, we hold the change and escalate with a recommendation for the appropriate board.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div ref={funnelInputsRef} className="md:col-span-4 flex flex-col gap-3">
+              {['Workstream A', 'Workstream B', 'External body', 'Programme board'].map((input) => (
+                <div key={input} data-funnel-input className="border border-navy rounded-full px-6 py-3 text-center bg-white">
+                  <span className="text-[15px] font-medium text-navy">{input}</span>
+                </div>
+              ))}
+            </div>
+            <div className="md:col-span-4 flex flex-col items-center">
+              <p className="text-[13px] font-semibold text-navy mb-3 text-center">All design &amp; service decisions</p>
+              <svg viewBox="0 0 220 200" className="w-full max-w-[260px] h-auto" aria-hidden="true">
+                <path ref={funnelPathRef} d="M 10 10 L 210 10 L 130 140 L 130 190 L 90 190 L 90 140 Z" fill="none" stroke="var(--navy)" strokeWidth="2" strokeLinejoin="round" />
+                <text x="110" y="80" textAnchor="middle" fill="var(--navy)" fontSize="14" fontWeight="600" fontFamily="Inter">Design authority</text>
+                <text x="110" y="98" textAnchor="middle" fill="var(--grey-text)" fontSize="11" fontFamily="Inter">The triage point</text>
+                <line x1="90" y1="115" x2="130" y2="115" stroke="var(--gold)" strokeWidth="2" />
+              </svg>
+            </div>
+            <div ref={funnelOutputsRef} className="md:col-span-4 flex flex-col gap-3">
+              {[
+                { title: 'Decide and log', sub: 'We make the call and record it.', colour: '#5BA56B' },
+                { title: 'Hold and flag', sub: 'Conflicts with active delivery.', colour: '#C9A44B' },
+                { title: 'Escalate with recommendation', sub: 'Route to the appropriate board.', colour: 'var(--navy)' },
+              ].map((out) => (
+                <div key={out.title} data-funnel-output className="border border-navy rounded-lg px-4 py-3 bg-white flex items-start gap-3">
+                  <span className="w-2.5 h-2.5 rounded-full mt-1.5 shrink-0" style={{ background: out.colour }} />
+                  <div>
+                    <p className="text-[15px] font-semibold text-navy leading-snug">{out.title}</p>
+                    <p className="text-[13px] text-[var(--grey-text)] mt-0.5">{out.sub}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. TEST BEFORE YOU COMMIT */}
+      <section className="section-light border-t border-[color:var(--border-light)]">
+        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
+          <span className="eyebrow mb-6" data-reveal>The method</span>
+          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
+            Test before you commit.
+          </h2>
+          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
+            We run controlled prototypes to test assumptions before teams commit resource. We test, learn and grow each idea until the evidence is there. Each cycle teaches you what to change before you start the next, so you build the right thing first time and avoid rework and wasted spend.
+          </p>
+          <p className="text-[12px] font-semibold tracking-[0.18em] uppercase text-[var(--gold)] text-center mb-8" data-reveal>The prototype mindset</p>
+          <div ref={loopContainerRef} className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10">
+            <div className="relative w-[320px] h-[320px] shrink-0">
+              <svg viewBox="0 0 320 320" className="absolute inset-0 w-full h-full" aria-hidden="true">
+                <circle ref={loopCircleRef} cx="160" cy="160" r="120" fill="none" stroke="var(--navy)" strokeWidth="1.5" strokeDasharray="5 6" opacity="0.45" />
+                <text x="160" y="155" textAnchor="middle" fill="var(--gold)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">REPEAT UNTIL</text>
+                <text x="160" y="172" textAnchor="middle" fill="var(--gold)" fontSize="12" fontWeight="600" fontFamily="Inter" letterSpacing="0.1em">CONFIDENT</text>
+              </svg>
+              <div ref={loopNodesRef}>
+                {/* Three steps of the prototype mindset, spaced evenly round the loop */}
+                <div data-loop-node className="absolute left-1/2 top-[calc(50%-120px)] -translate-x-1/2 -translate-y-1/2 bg-white border border-navy rounded-md px-5 py-2.5">
+                  <span className="text-[15px] font-semibold text-navy">Test</span>
+                </div>
+                <div data-loop-node className="absolute left-[calc(50%+104px)] top-[calc(50%+60px)] -translate-x-1/2 -translate-y-1/2 bg-white border border-navy rounded-md px-5 py-2.5">
+                  <span className="text-[15px] font-semibold text-navy">Learn</span>
+                </div>
+                <div data-loop-node className="absolute left-[calc(50%-104px)] top-[calc(50%+60px)] -translate-x-1/2 -translate-y-1/2 bg-white border border-navy rounded-md px-5 py-2.5">
+                  <span className="text-[15px] font-semibold text-navy">Grow</span>
+                </div>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <svg width="48" height="20" viewBox="0 0 48 20" className="text-[var(--gold)]" aria-hidden="true">
+                <path ref={loopArrowRef} d="M 0 10 L 38 10" stroke="currentColor" strokeWidth="2" fill="none" />
+                <polygon points="48,10 38,5 38,15" fill="currentColor" />
+              </svg>
+              <div ref={loopCommitRef} className="border-2 border-[var(--gold)] rounded-md px-6 py-3 bg-white">
+                <span className="text-[16px] font-semibold text-navy">Commit resource</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 8. BUILD FOR THE FUTURE */}
+      <section className="section-light border-t border-[color:var(--border-light)]">
+        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
+          <span className="eyebrow mb-6" data-reveal>The legacy</span>
+          <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6 max-w-[760px]" data-reveal>
+            What stays when we leave.
+          </h2>
+          <p className="max-w-[680px] text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed mb-16" data-reveal>
+            We start every governance decision with the person who uses the service and work back through the teams and systems behind it. We write the principles your organisation adopts as its standard, coach your staff on systemic service design and train a successor. Your teams think in services and systems, your governance catches conflicts and your investment delivers what users need.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-6 md:gap-8 items-stretch">
+            <div ref={handoverLeftRef} className="bg-navy rounded-lg p-8 flex flex-col">
+              <p className="text-[var(--gold)] text-[12px] font-semibold tracking-[0.18em] uppercase mb-4">During</p>
+              <h3 className="text-white text-[24px] font-semibold mb-3">Our engagement</h3>
+              <p className="text-white/75 text-[15px] leading-relaxed">
+                We design the operating model, blueprint journeys, write principles and lead delivery, coaching your teams alongside the work.
+              </p>
+            </div>
+            <div ref={handoverArrowRef} className="flex md:flex-col items-center justify-center gap-3 py-4 md:py-0">
+              <div className="w-12 h-12 rounded-full border-2 border-[var(--gold)] flex items-center justify-center">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </div>
+              <p className="text-[var(--gold)] text-[11px] font-semibold tracking-[0.18em] uppercase text-center">Clean<br className="hidden md:block" /> handover</p>
+            </div>
+            <div ref={handoverRightRef} className="bg-white border border-[color:var(--border-card)] rounded-lg p-8 flex flex-col">
+              <p className="text-[var(--gold)] text-[12px] font-semibold tracking-[0.18em] uppercase mb-4">After</p>
+              <h3 className="text-navy text-[24px] font-semibold mb-3">Your capability</h3>
+              <p className="text-[var(--grey-text)] text-[15px] leading-relaxed">
+                A trained successor holds the role. The principles, artefacts and methodology stay with your organisation and keep working.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 11. ABOUT */}
       <section className="section-light border-t border-[color:var(--border-light)]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-24 md:py-[110px]">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
             <div className="md:col-span-7">
-              <span className="eyebrow mb-6" data-reveal>About us</span>
+              <span className="eyebrow mb-6" data-reveal>Who you work with</span>
               <h2 className="text-navy text-[36px] md:text-[44px] font-semibold tracking-[-0.02em] leading-[1.12] mt-5 mb-6" data-reveal>
-                About us.
+                Samuel Field.
               </h2>
               <p className="text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed" data-reveal>
-                Eddystone Mersey Consulting designs services and the systems they run inside, across UK central government and higher education. Our founder, Samuel Field, learned his craft delivering in central government under GDS service standards. We bring that discipline to every organisation we work with, then write the principles and standards your context needs.
+                Samuel Field leads every engagement. He spent seven years in product roles at HM Land Registry, where his team won a Real Innovation Technology Award. At DEFRA he led the Windsor Framework Pet Travel Scheme from inception to live under the GDS Service Standard.{' '}
+                <Link to="/about" className="text-[var(--gold)] underline underline-offset-4 hover:opacity-80">More about Samuel</Link>
               </p>
             </div>
             <div className="md:col-span-5 bg-navy rounded-lg p-10 text-left" data-reveal>
