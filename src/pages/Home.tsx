@@ -197,11 +197,11 @@ export default function Home() {
             Book a call
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </CalendlyButton>
-          <p className="text-[#A9B4C6] text-[14px] mt-10">
-            <a href="mailto:samuel.field@eddystonemersey.com" className="hover:text-[var(--gold)] transition-colors">
+          <p className="text-[#A9B4C6] text-[14px] mt-10 flex flex-wrap justify-center gap-x-3 gap-y-1">
+            <a href="mailto:samuel.field@eddystonemersey.com" className="hover:text-[var(--gold)] transition-colors break-all">
               samuel.field@eddystonemersey.com
             </a>
-            <span className="mx-3 opacity-40">|</span>
+            <span className="opacity-40 hidden sm:inline" aria-hidden="true">|</span>
             <span>eddystonemersey.com</span>
           </p>
         </div>

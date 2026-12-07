@@ -29,7 +29,7 @@ const bring = [
 export default function EducationCloud() {
   useRevealOnScroll()
   usePageMeta(
-    'Salesforce Education Cloud for Universities | Eddystone Mersey Consulting',
+    'Education Cloud for Universities | Eddystone Mersey',
     'Service design, product ownership and change management for Salesforce Education Cloud implementations in UK higher education.'
   )
 

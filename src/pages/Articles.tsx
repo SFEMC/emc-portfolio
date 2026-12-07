@@ -2,6 +2,7 @@ import { useEffect, useState, useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { format, parseISO } from 'date-fns'
 import { useRevealOnScroll } from '../hooks/useScrollAnim'
+import { usePageMeta } from '../hooks/usePageMeta'
 
 interface ArticleEntry {
   title: string
@@ -59,6 +60,10 @@ const PINNED_SLUGS = new Set([
 ])
 
 export default function Articles() {
+  usePageMeta(
+    'Writing | Eddystone Mersey',
+    'Samuel Field writes about service design, systems thinking, delivery and transformation in UK government and higher education.'
+  )
   useRevealOnScroll()
   const [articles, setArticles] = useState<ArticleEntry[]>([])
   const [activeFilter, setActiveFilter] = useState<string>('All')
@@ -156,7 +161,7 @@ export default function Articles() {
                         <span
                           key={tag}
                           className="text-[11px] font-semibold tracking-[0.14em] uppercase px-2.5 py-1 rounded-sm"
-                          style={{ background: 'rgba(201,164,75,0.12)', color: 'var(--gold)' }}
+                          style={{ background: 'rgba(201,164,75,0.12)', color: 'var(--gold-text)' }}
                         >
                           {tag}
                         </span>

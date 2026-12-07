@@ -16,6 +16,7 @@
   --slate:        #2C3E5A;
   --gold:         #C9A44B;
   --gold-light:   #F0D880;
+  --gold-text:    #856A1E; /* gold for text on light backgrounds: 4.7:1 on warm white */
   --grey-text:    #555555;
   --warm-white:   #F5F5F2;
   --white:        #FFFFFF;
@@ -95,7 +96,7 @@ a { color: inherit; text-decoration: none; }
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
   display: inline-flex;
   align-items: center;
   gap: 16px;
@@ -118,7 +119,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .link-accent {
-  color: var(--gold);
+  color: var(--gold-text);
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
@@ -225,7 +226,7 @@ a { color: inherit; text-decoration: none; }
 .article-content h3 { font-size: 1.25rem; margin-top: 1.75rem; margin-bottom: 0.5rem; }
 .article-content p { margin-bottom: 1.35rem; color: var(--grey-text); }
 .article-content strong { font-weight: 600; color: var(--navy-primary); }
-.article-content a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.article-content a { color: var(--gold-text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .article-content a:hover { opacity: 0.75; }
 .article-content ul,
 .article-content ol { margin-bottom: 1.35rem; padding-left: 1.5rem; color: var(--grey-text); }
@@ -249,7 +250,7 @@ a { color: inherit; text-decoration: none; }
 /* Quieter source note that sits below a rule at the foot of an essay. */
 .source-note { font-family: 'Inter', sans-serif; font-size: 0.85rem; line-height: 1.65; color: var(--muted); }
 .source-note p { margin-bottom: 0.75rem; }
-.source-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+.source-note a { color: var(--gold-text); text-decoration: underline; text-underline-offset: 2px; }
 .source-note strong { color: var(--navy-primary); font-weight: 600; }
 .source-note ul, .source-note ol { padding-left: 1.25rem; margin-bottom: 0.75rem; }
 .source-note li { margin-bottom: 0.3rem; }
@@ -262,3 +263,19 @@ a { color: inherit; text-decoration: none; }
   color: var(--grey-text);
   white-space: pre-wrap;
 }
+
+/* ============================================================
+   Accessible gold text. Brand gold (#C9A44B) reaches only 2.2:1 on
+   light backgrounds, so gold text on light sections uses --gold-text.
+   Dark panels keep the brand gold.
+   ============================================================ */
+.section-light .text-\[var\(--gold\)\],
+.section-surface .text-\[var\(--gold\)\],
+.emc-card .text-\[var\(--gold\)\] { color: var(--gold-text); }
+.on-dark .eyebrow, .section-navy .eyebrow, .section-navy-deep .eyebrow,
+.on-dark .text-\[var\(--gold\)\], .section-navy .text-\[var\(--gold\)\],
+.section-navy-deep .text-\[var\(--gold\)\], .bg-navy .text-\[var\(--gold\)\] { color: var(--gold); }
+
+/* Slide-in animations start elements 30 to 40px off to the side. Clip them
+   so phones never scroll sideways before an animation runs. */
+#root { overflow-x: clip; }

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom'
 import { marked } from 'marked'
 import { format, parseISO } from 'date-fns'
 import CalendlyButton from '../components/CalendlyButton'
+import { usePageMeta } from '../hooks/usePageMeta'
 
 interface ArticleMeta {
   title: string
@@ -56,6 +57,14 @@ export default function Article() {
   const { slug } = useParams<{ slug: string }>()
   const [article, setArticle] = useState<{ meta: ArticleMeta; html: string } | null>(null)
   const [notFound, setNotFound] = useState(false)
+
+  // Title and description for Google: the article's own, kept to 60 and 155 characters
+  const fullTitle = article ? `${article.meta.title} | Eddystone Mersey` : 'Writing | Eddystone Mersey'
+  const summary = article?.meta.summary ?? ''
+  usePageMeta(
+    fullTitle.length <= 60 || !article ? fullTitle : article.meta.title,
+    summary.length <= 155 ? summary : summary.slice(0, summary.lastIndexOf(' ', 152)) + '...'
+  )
 
   useEffect(() => {
     async function load() {

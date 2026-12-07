@@ -1,7 +1,7 @@
 ---
 title: "Thinking in Services"
 date: "2026-03-31"
-summary: "Universities have teams, systems, and documented processes — but no single owner of the end-to-end service experience. What changes when you stop designing around internal processes and start thinking in services."
+summary: "Universities have teams, systems and documented processes, but no single owner of the end-to-end service experience. What changes when you stop designing around internal processes and start thinking in services."
 tags: ["Higher Education", "Service Design"]
 slug: "thinking-in-services"
 ---

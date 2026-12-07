@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { format, parseISO } from 'date-fns'
 import projectsData from '../content/projects.json'
 import ProjectPreview from '../components/ProjectPreviews'
+import { usePageMeta } from '../hooks/usePageMeta'
 
 interface ProjectDetail {
   what: string
@@ -26,6 +27,10 @@ interface Project {
 const categories = ['All', 'Code', 'AI Experiment', 'Creative']
 
 export default function Projects() {
+  usePageMeta(
+    'Side projects | Eddystone Mersey',
+    'We build hobby projects outside client work to learn new tools and stay close to the technology our delivery teams use.'
+  )
   const [activeCategory, setActiveCategory] = useState('All')
   const [expanded, setExpanded] = useState<number | null>(null)
 

@@ -92,8 +92,8 @@ const engagements = [
 export default function Delivery() {
   useRevealOnScroll()
   usePageMeta(
-    'Technology and Product Delivery | Eddystone Mersey Consulting',
-    'Service-led delivery for SaaS platforms and custom builds. We design the service and own the build, so what you buy or build works for the people who use it.'
+    'Platform Implementation and Product Delivery | EMC',
+    'Service-led delivery for SaaS platforms and custom builds. We design the service and own the build, so the platform works for the people who use it.'
   )
 
   // Support links such as /delivery#how-we-deliver from other pages
@@ -114,9 +114,9 @@ export default function Delivery() {
       <section className="section-navy-deep on-dark min-h-[calc(100vh-84px)] flex items-center">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-20 text-center w-full">
           <img src="/logo-white.png" alt="Eddystone Mersey Consulting" className="h-24 md:h-28 w-auto mx-auto mb-10" data-reveal />
-          <span className="eyebrow justify-center mb-6" data-reveal>Technology and product delivery</span>
+          <span className="eyebrow justify-center mb-6" data-reveal>Platform implementation</span>
           <h1 className="text-white text-[44px] sm:text-[60px] md:text-[76px] font-semibold leading-[1.04] tracking-[-0.03em] mt-5 mb-6" data-reveal>
-            Technology and Product Delivery.
+            Platform Implementation and Product Delivery.
           </h1>
           <p className="text-white text-[20px] md:text-[24px] font-semibold mb-3" data-reveal>
             Service-led delivery for SaaS platforms and custom builds.

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useRevealOnScroll, gsap, ScrollTrigger, prefersReducedMotion } from '../hooks/useScrollAnim'
+import { usePageMeta } from '../hooks/usePageMeta'
 
 type BookCard = {
   category: string
@@ -116,6 +117,10 @@ const tabs: { value: SectionFilter; label: string }[] = [
 ]
 
 export default function Resources() {
+  usePageMeta(
+    'Resources | Eddystone Mersey',
+    "Samuel's reading list on service design, systems thinking, operating models and digital transformation, with a note on why each one matters."
+  )
   useRevealOnScroll()
   const [filter, setFilter] = useState<SectionFilter>('all')
   const [showAllBooks, setShowAllBooks] = useState(false)

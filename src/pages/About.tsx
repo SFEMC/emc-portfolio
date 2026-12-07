@@ -1,6 +1,11 @@
 import CalendlyButton from '../components/CalendlyButton'
+import { usePageMeta } from '../hooks/usePageMeta'
 
 export default function About() {
+  usePageMeta(
+    'About | Eddystone Mersey',
+    'We design services and the systems they run inside, across UK central government and higher education. Samuel Field leads the firm.'
+  )
   return (
     <>
       {/* Header */}
@@ -37,7 +42,7 @@ export default function About() {
             </div>
             <div className="md:col-span-8 text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed space-y-5">
               <p>
-                Samuel won a Real Innovation Technology Award for his work transforming how a government department processes applications. He spent seven years working on transformation at that department, starting as an apprentice in operations and leaving as an established product owner. He went on to manage service design and delivery at a major government department.
+                Samuel's team won a Real Innovation Technology Award for transforming how a government department processes applications. He spent seven years working on transformation at that department, starting as an apprentice in operations and leaving as an established product owner. He went on to manage service design and delivery at a major government department.
               </p>
               <p>
                 Through his work, he designs services and the systems they run inside. He traces what breaks back to the incentives, governance structures and feedback loops that produce it. He prototypes and iterates before anyone commits resource. He builds the operating model, develops strategy and stays until the service goes live.

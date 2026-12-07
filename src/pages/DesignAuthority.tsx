@@ -4,6 +4,7 @@ import CalendlyButton from '../components/CalendlyButton'
 import TouchpointMatrix from '../components/diagrams/TouchpointMatrix'
 import SystemRings from '../components/diagrams/SystemRings'
 import { useRevealOnScroll, gsap, ScrollTrigger, prefersReducedMotion } from '../hooks/useScrollAnim'
+import { usePageMeta } from '../hooks/usePageMeta'
 
 const scenarios = [
   {
@@ -77,6 +78,10 @@ const scenarios = [
 ] as const
 
 export default function DesignAuthority() {
+  usePageMeta(
+    'Design Authority | Eddystone Mersey',
+    'We hold the service and system view across your transformation, so each design decision fits the whole and you invest in the right thing.'
+  )
   useRevealOnScroll()
   const [selected, setSelected] = useState<string>('role')
 
@@ -569,7 +574,7 @@ export default function DesignAuthority() {
           <p className="text-navy text-[16px] font-semibold text-center mt-4 max-w-2xl mx-auto">
             We can also own the delivery of what we design.{' '}
             <Link to="/delivery" className="text-[var(--gold)] underline underline-offset-4 hover:opacity-80">
-              See Technology and Product Delivery.
+              See Platform Implementation and Product Delivery.
             </Link>
           </p>
         </div>
