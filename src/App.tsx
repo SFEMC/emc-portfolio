@@ -16,6 +16,7 @@ import EyesWideOpen from './pages/EyesWideOpen'
 import EyesWideOpenEssay from './pages/EyesWideOpenEssay'
 import Collections from './pages/Collections'
 import NotFound from './pages/NotFound'
+import Maintenance from './pages/Maintenance'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import PageTransition from './components/PageTransition'
@@ -55,17 +56,32 @@ function AnimatedRoutes() {
   )
 }
 
-export default function App() {
+// Site-wide holding page. While true, every public address shows the
+// "We are updating our website" page with no navigation. The private
+// sections below keep working. Set to false to bring the full site back.
+const MAINTENANCE = true
+const PRIVATE_PREFIXES = ['/collections', '/art-of-systemic-design', '/eyes-wide-open']
+
+function Shell() {
+  const { pathname } = useLocation()
+  const isPrivate = PRIVATE_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'))
+  if (MAINTENANCE && !isPrivate) return <Maintenance />
   return (
-    <BrowserRouter>
-      <ScrollToTop />
-      <div className="bg-bg min-h-screen flex flex-col">
+    <div className="bg-bg min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1">
           <AnimatedRoutes />
         </main>
         <Footer />
       </div>
+  )
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <ScrollToTop />
+      <Shell />
     </BrowserRouter>
   )
 }
