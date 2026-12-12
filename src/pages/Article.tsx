@@ -90,7 +90,7 @@ export default function Article() {
     return (
       <div className="max-w-3xl mx-auto px-6 py-20 text-center">
         <h1 className="font-display text-[32px] font-medium text-ink mb-4">Article not found</h1>
-        <Link to="/articles" className="link-accent">Back to writing</Link>
+        <Link to="/writing" className="link-accent">Back to writing</Link>
       </div>
     )
   }
@@ -109,7 +109,7 @@ export default function Article() {
     <div className="max-w-7xl mx-auto px-6 lg:px-10 py-14 md:py-20">
       {/* Back link */}
       <Link
-        to="/articles"
+        to="/writing"
         className="text-[14px] font-medium text-muted hover:text-accent transition-colors inline-flex items-center gap-2 mb-14"
       >
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
@@ -172,7 +172,7 @@ export default function Article() {
             className="border-t mt-16 pt-10 flex flex-wrap justify-between items-center gap-4"
             style={{ borderColor: 'var(--border)' }}
           >
-            <Link to="/articles" className="text-[14px] font-medium text-muted hover:text-accent transition-colors inline-flex items-center gap-2">
+            <Link to="/writing" className="text-[14px] font-medium text-muted hover:text-accent transition-colors inline-flex items-center gap-2">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
               All writing
             </Link>

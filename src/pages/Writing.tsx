@@ -43,14 +43,28 @@ const mdModules = import.meta.glob('/src/content/articles/*.md', { query: '?raw'
 
 const TOPIC_FILTERS = [
   'All',
+  'Product Management',
   'Service Design',
   'Systems Thinking',
-  'Delivery',
-  'Higher Education',
-  'Transformation',
-  'Government',
-  'User-Centred Design',
+  'Organisational Change',
+  'Technology',
 ]
+
+// Topic for each article, approved by Samuel on 12 December 2026.
+// Filtering uses this map; the article files and their tag labels stay unchanged.
+const ARTICLE_TOPICS: Record<string, string[]> = {
+  'build-the-wrong-thing-first': ['Service Design', 'Product Management'],
+  'change-feels-like-loss': ['Organisational Change'],
+  'first-6-months-higher-education': ['Organisational Change'],
+  'second-brain-obsidian': ['Technology'],
+  'start-designing-your-services': ['Service Design', 'Systems Thinking'],
+  'test-before-you-transform': ['Organisational Change', 'Service Design'],
+  'the-problem-with-user-centred-as-a-label': ['Service Design', 'Product Management'],
+  'thinking-in-services': ['Service Design', 'Systems Thinking'],
+  'what-happens-after-launch': ['Product Management', 'Service Design'],
+  'why-services-keep-breaking': ['Systems Thinking', 'Service Design'],
+  'your-service-map-is-wrong': ['Service Design', 'Systems Thinking'],
+}
 
 const PINNED_SLUGS = new Set([
   'thinking-in-services',
@@ -59,10 +73,10 @@ const PINNED_SLUGS = new Set([
   'first-6-months-higher-education',
 ])
 
-export default function Articles() {
+export default function Writing() {
   usePageMeta(
-    'Writing | Eddystone Mersey',
-    'Samuel Field writes about service design, systems thinking, delivery and transformation in UK government and higher education.'
+    'Writing on Product Management and Services | Eddystone Mersey',
+    'Writing by Samuel Field on Product Management, service design, systems thinking, organisational change and technology.'
   )
   useRevealOnScroll()
   const [articles, setArticles] = useState<ArticleEntry[]>([])
@@ -92,7 +106,7 @@ export default function Articles() {
 
   const filtered = useMemo(() => {
     if (activeFilter === 'All') return articles
-    return articles.filter((a) => a.tags.includes(activeFilter))
+    return articles.filter((a) => (a.slug ? ARTICLE_TOPICS[a.slug] ?? [] : []).includes(activeFilter))
   }, [articles, activeFilter])
 
   return (
@@ -100,13 +114,20 @@ export default function Articles() {
       {/* Header */}
       <section className="section-light">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 pt-20 md:pt-28 pb-12">
-          <span className="eyebrow mb-6">Writing</span>
-          <h1 className="text-navy text-[44px] md:text-[56px] font-semibold tracking-[-0.025em] leading-[1.06] mt-5 mb-8 max-w-3xl">
-            Thinking out loud.
+          <h1 className="text-navy text-[44px] md:text-[56px] font-semibold tracking-[-0.025em] leading-[1.06] mb-6 max-w-3xl">
+            Writing
           </h1>
-          <p className="text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed max-w-[680px]">
-            Samuel writes about service design, systems thinking, delivery and transformation in higher education and government.
-          </p>
+          <h2 className="text-navy text-[24px] md:text-[30px] font-semibold tracking-[-0.015em] leading-[1.2] mb-8 max-w-3xl">
+            Thinking about products, services and the systems around them.
+          </h2>
+          <div className="text-[var(--grey-text)] text-[18px] md:text-[19px] leading-relaxed max-w-[680px] space-y-5">
+            <p>
+              I write about Product Management, service design, systems thinking, organisational change and technology. Some pieces come directly from work I've been involved in. Others are questions I'm trying to understand or ideas I want to explore.
+            </p>
+            <p>
+              The writing is a place to think in the open. It does not all fit into one discipline, and it does not need to.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -121,6 +142,7 @@ export default function Articles() {
                 <button
                   key={topic}
                   onClick={() => setActiveFilter(topic)}
+                  aria-pressed={active}
                   className="px-4 py-2 text-[13px] font-semibold rounded-full transition-all"
                   style={{
                     background: active ? 'var(--gold)' : 'transparent',
@@ -167,9 +189,9 @@ export default function Articles() {
                         </span>
                       ))}
                     </div>
-                    <h2 className="text-navy text-[22px] font-semibold leading-snug mb-3 group-hover:text-[var(--gold)] transition-colors">
+                    <h3 className="text-navy text-[22px] font-semibold leading-snug mb-3 group-hover:text-[var(--gold-text)] transition-colors">
                       {article.title}
-                    </h2>
+                    </h3>
                     <p className="text-[var(--grey-text)] text-[15px] leading-relaxed mb-5 flex-1">
                       {article.summary}
                     </p>

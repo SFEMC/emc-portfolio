@@ -4,10 +4,10 @@ import CalendlyButton from './CalendlyButton'
 
 const navItems = [
   { label: 'Home', path: '/' },
-  { label: 'Design Authority', path: '/design-authority' },
-  { label: 'Delivery', path: '/delivery' },
-  { label: 'Writing', path: '/articles' },
-  { label: 'Resources', path: '/resources' },
+  { label: 'Product Management', path: '/product-management' },
+  { label: 'Education Cloud', path: '/education-cloud' },
+  { label: 'Experience', path: '/experience' },
+  { label: 'Writing', path: '/writing' },
   { label: 'About', path: '/about' },
 ]
 

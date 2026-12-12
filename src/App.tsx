@@ -1,14 +1,13 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
 import Home from './pages/Home'
 import About from './pages/About'
-import DesignAuthority from './pages/DesignAuthority'
-import Delivery from './pages/Delivery'
+import ProductManagement from './pages/ProductManagement'
 import EducationCloud from './pages/EducationCloud'
-import Resources from './pages/Resources'
-import Articles from './pages/Articles'
+import Experience from './pages/Experience'
+import Writing from './pages/Writing'
 import Article from './pages/Article'
-import Projects from './pages/Projects'
+import ThingsIveBuilt from './pages/ThingsIveBuilt'
 // Private sections. Reachable by direct link only; not linked from any nav.
 import ArtOfSystemicDesign from './pages/ArtOfSystemicDesign'
 import ArtOfSystemicDesignArticle from './pages/ArtOfSystemicDesignArticle'
@@ -35,14 +34,21 @@ function AnimatedRoutes() {
     <PageTransition>
       <Routes location={location}>
         <Route path="/" element={<Home />} />
-        <Route path="/design-authority" element={<DesignAuthority />} />
-        <Route path="/delivery" element={<Delivery />} />
-        <Route path="/delivery/education-cloud" element={<EducationCloud />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/articles" element={<Articles />} />
+        <Route path="/product-management" element={<ProductManagement />} />
+        <Route path="/education-cloud" element={<EducationCloud />} />
+        <Route path="/experience" element={<Experience />} />
+        <Route path="/writing" element={<Writing />} />
         <Route path="/articles/:slug" element={<Article />} />
-        <Route path="/projects" element={<Projects />} />
-        <Route path="/resources" element={<Resources />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/things-ive-built" element={<ThingsIveBuilt />} />
+        {/* Old addresses. vercel.json sends permanent redirects for direct visits;
+            these cover navigation inside the app. */}
+        <Route path="/design-authority" element={<Navigate to="/product-management" replace />} />
+        <Route path="/delivery" element={<Navigate to="/product-management" replace />} />
+        <Route path="/delivery/education-cloud" element={<Navigate to="/education-cloud" replace />} />
+        <Route path="/articles" element={<Navigate to="/writing" replace />} />
+        <Route path="/projects" element={<Navigate to="/things-ive-built" replace />} />
+        <Route path="/resources" element={<Navigate to="/writing" replace />} />
         {/* Private sections — direct link only, noindex/nofollow, no nav entry */}
         <Route path="/collections" element={<Collections />} />
         <Route path="/art-of-systemic-design" element={<ArtOfSystemicDesign />} />

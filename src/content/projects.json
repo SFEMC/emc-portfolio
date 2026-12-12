@@ -2,7 +2,7 @@
   {
     "title": "Freed",
     "date": "2026-03-28",
-    "summary": "A UK-wide dietary restaurant discovery platform. Interactive map with 120,000+ venues, dietary filters, community reviews, and venue verification.",
+    "summary": "A UK-wide dietary restaurant discovery platform. It brings together an interactive map, dietary filters, community reviews and venue verification across more than 120,000 venues.",
     "tags": ["Next.js", "PostgreSQL", "PostGIS", "MapLibre", "Tailwind"],
     "category": "AI Experiment",
     "liveUrl": "",
@@ -19,7 +19,7 @@
   {
     "title": "Day Notes",
     "date": "2026-03-26",
-    "summary": "Personal daily reflection journal with 5 entry templates, energy tracking, a smart Telegram reminder system, and weekly reviews. Sundays are blocked as rest days.",
+    "summary": "A personal daily reflection journal with different entry templates, energy tracking, reminders and weekly reviews.",
     "tags": ["Next.js", "Turso", "Telegram Bot API", "Tailwind"],
     "category": "AI Experiment",
     "liveUrl": "",
@@ -36,7 +36,7 @@
   {
     "title": "EMC To-Do",
     "date": "2026-03-20",
-    "summary": "Priority-driven task manager with drag-and-drop, snooze, subtasks, completion reasons, and automated Telegram briefings. Weekly email summaries via Resend.",
+    "summary": "A priority-driven task manager with drag-and-drop organisation, snoozing, subtasks, completion reasons and automated briefings.",
     "tags": ["Next.js", "Supabase", "@dnd-kit", "Resend", "Telegram"],
     "category": "AI Experiment",
     "liveUrl": "",
@@ -53,7 +53,7 @@
   {
     "title": "EMC Portfolio",
     "date": "2026-03-31",
-    "summary": "This site. Pages for each offer, articles in markdown with tag filtering, and a curated reading list.",
+    "summary": "The website for Eddystone Mersey. It brings together the consultancy's offer, writing and information about the work.",
     "tags": ["React", "TypeScript", "Tailwind", "Vite", "Vercel"],
     "category": "Code",
     "liveUrl": "",
@@ -70,7 +70,7 @@
   {
     "title": "Base Physiotherapy",
     "date": "2025-06-01",
-    "summary": "Website for a physiotherapy practice in Plymouth.",
+    "summary": "A website for a physiotherapy practice in Plymouth.",
     "tags": ["Next.js", "Sanity", "Vercel"],
     "category": "Code",
     "liveUrl": "",

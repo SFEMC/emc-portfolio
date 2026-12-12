@@ -26,10 +26,10 @@ interface Project {
 
 const categories = ['All', 'Code', 'AI Experiment', 'Creative']
 
-export default function Projects() {
+export default function ThingsIveBuilt() {
   usePageMeta(
-    'Side projects | Eddystone Mersey',
-    'We build hobby projects outside client work to learn new tools and stay close to the technology our delivery teams use.'
+    "Things I've Built | Eddystone Mersey",
+    'Independent projects and experiments by Samuel Field, exploring products, technology and ideas through making.'
   )
   const [activeCategory, setActiveCategory] = useState('All')
   const [expanded, setExpanded] = useState<number | null>(null)
@@ -48,13 +48,20 @@ export default function Projects() {
       {/* Header */}
       <div className="grid grid-cols-12 gap-6 mb-16 md:mb-20">
         <div className="col-span-12 md:col-span-10">
-          <p className="eyebrow mb-6">Side projects</p>
-          <h1 className="font-display text-[44px] md:text-[64px] lg:text-[80px] leading-[1.02] tracking-tight text-navy font-bold mb-8">
-            What we build to stay close to the technology.
+          <h1 className="font-display text-[44px] md:text-[64px] leading-[1.02] tracking-tight text-navy font-bold mb-6">
+            Things I've Built
           </h1>
-          <p className="text-[18px] md:text-[19px] text-muted leading-relaxed max-w-2xl">
-            We build things outside client work to stay sharp and learn new tools. These are hobby projects, experiments with AI-assisted development that keep us close to the technology our delivery teams work with.
-          </p>
+          <h2 className="text-navy text-[24px] md:text-[30px] font-semibold tracking-[-0.015em] leading-[1.2] mb-8">
+            Independent projects and experiments.
+          </h2>
+          <div className="text-[18px] md:text-[19px] text-muted leading-relaxed max-w-2xl space-y-5">
+            <p>
+              Alongside my Product Management work, I build things to explore ideas, learn new tools and stay close to the technology behind the products and services I work with.
+            </p>
+            <p>
+              These are independent projects, not client case studies. Some are experiments, some are useful tools and some are simply things I wanted to make.
+            </p>
+          </div>
         </div>
       </div>
 
@@ -112,27 +119,16 @@ export default function Projects() {
                       )}
                     </div>
                     <span className="text-[12px] text-muted">
-                      {isExpanded ? '— Close' : 'Open'}
+                      {isExpanded ? 'Close' : 'Open'}
                     </span>
                   </div>
 
-                  <h2 className="font-display text-[24px] md:text-[28px] font-medium text-ink leading-tight mb-3">
+                  <h3 className="font-display text-[24px] md:text-[28px] font-medium text-ink leading-tight mb-3">
                     {project.title}
-                  </h2>
-                  <p className="text-[15px] text-ink-soft leading-relaxed mb-5">
+                  </h3>
+                  <p className="text-[15px] text-ink-soft leading-relaxed">
                     {project.summary}
                   </p>
-                  <div className="flex flex-wrap gap-2">
-                    {project.tags.map(tag => (
-                      <span
-                        key={tag}
-                        className="text-[12px] font-medium px-2.5 py-1 rounded-md"
-                        style={{ background: 'var(--bg)', color: 'var(--ink-soft)', border: '1px solid var(--border)' }}
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
                 </div>
 
                 {/* Expanded detail */}
