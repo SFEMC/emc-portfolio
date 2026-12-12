@@ -69,7 +69,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-9">
+        <div className="hidden lg:flex items-center gap-8">
           {navItems.map((item) => (
             <Link
               key={item.path}
@@ -88,8 +88,9 @@ export default function Navbar() {
         {/* Mobile hamburger */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="md:hidden p-2"
+          className="lg:hidden p-2"
           aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
         >
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--navy-primary)" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
             {mobileOpen ? (
@@ -103,7 +104,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden border-t" style={{ borderColor: 'var(--border-light, #E3E3DE)' }}>
+        <div className="lg:hidden border-t" style={{ borderColor: 'var(--border-light, #E3E3DE)' }}>
           <div className="max-w-[1200px] mx-auto px-6 py-6 flex flex-col gap-1">
             {navItems.map((item) => (
               <Link

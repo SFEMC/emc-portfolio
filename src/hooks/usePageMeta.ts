@@ -34,21 +34,28 @@ export function usePageMeta(title: string, description: string) {
     const prevOgUrl = setMeta('meta[property="og:url"]', 'property', 'og:url', url)
 
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+    const createdCanonical = !canonical
     if (!canonical) {
       canonical = document.createElement('link')
       canonical.rel = 'canonical'
       document.head.appendChild(canonical)
     }
-    const prevCanonical = canonical.href
-    canonical.href = url
+    const prevCanonical = canonical.getAttribute('href') ?? ''
+    canonical.setAttribute('href', url)
 
     return () => {
-      document.title = previousTitle
-      setMeta('meta[name="description"]', 'name', 'description', prevDesc)
-      setMeta('meta[property="og:title"]', 'property', 'og:title', prevOgTitle)
-      setMeta('meta[property="og:description"]', 'property', 'og:description', prevOgDesc)
-      setMeta('meta[property="og:url"]', 'property', 'og:url', prevOgUrl)
-      if (canonical) canonical.href = prevCanonical
+      // Restore only what this page still owns, so a page that has already
+      // mounted and set its own values is never overwritten.
+      if (document.title === title) document.title = previousTitle
+      const own = (sel: string, v: string) => document.head.querySelector<HTMLMetaElement>(sel)?.content === v
+      if (own('meta[name="description"]', description)) setMeta('meta[name="description"]', 'name', 'description', prevDesc)
+      if (own('meta[property="og:title"]', title)) setMeta('meta[property="og:title"]', 'property', 'og:title', prevOgTitle)
+      if (own('meta[property="og:description"]', description)) setMeta('meta[property="og:description"]', 'property', 'og:description', prevOgDesc)
+      if (own('meta[property="og:url"]', url)) setMeta('meta[property="og:url"]', 'property', 'og:url', prevOgUrl)
+      if (canonical && canonical.getAttribute('href') === url) {
+        if (createdCanonical || !prevCanonical) canonical.remove()
+        else canonical.setAttribute('href', prevCanonical)
+      }
     }
   }, [title, description, pathname])
 }
