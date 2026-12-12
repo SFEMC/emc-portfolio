@@ -56,10 +56,15 @@ function AnimatedRoutes() {
   )
 }
 
-// Site-wide holding page. While true, every public address shows the
-// "We are updating our website" page with no navigation. The private
-// sections below keep working. Set to false to bring the full site back.
-const MAINTENANCE = true
+// Site-wide holding page. While HOLDING_PAGE_ON_LIVE is true, every public
+// address on the live domain shows the holding page with no navigation.
+// Vercel preview links and local development show the full site, so the
+// rebuild can be reviewed before launch. The private sections keep working.
+// Set HOLDING_PAGE_ON_LIVE to false to bring the full site back on the live domain.
+const HOLDING_PAGE_ON_LIVE = true
+const LIVE_HOSTS = ['eddystonemersey.com', 'www.eddystonemersey.com']
+const MAINTENANCE =
+  HOLDING_PAGE_ON_LIVE && typeof window !== 'undefined' && LIVE_HOSTS.includes(window.location.hostname)
 const PRIVATE_PREFIXES = ['/collections', '/art-of-systemic-design', '/eyes-wide-open']
 
 function Shell() {
