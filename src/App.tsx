@@ -67,7 +67,7 @@ function AnimatedRoutes() {
 // Vercel preview links and local development show the full site, so the
 // rebuild can be reviewed before launch. The private sections keep working.
 // Set HOLDING_PAGE_ON_LIVE to false to bring the full site back on the live domain.
-const HOLDING_PAGE_ON_LIVE = true
+const HOLDING_PAGE_ON_LIVE = false
 const LIVE_HOSTS = ['eddystonemersey.com', 'www.eddystonemersey.com']
 const MAINTENANCE =
   HOLDING_PAGE_ON_LIVE && typeof window !== 'undefined' && LIVE_HOSTS.includes(window.location.hostname)
